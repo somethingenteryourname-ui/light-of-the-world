@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "lightoftheworld",
+  "version": "${version}",
+  "name": "Light of the World",
+  "description": "A mod about Jesus: real churches in the world, a Holy Bible you can read, prayer that is really answered once you learn to pray, and holy crosses that grow stronger the better they are - with dramatic light from heaven, kneeling and cross animations.",
+  "authors": [
+    "Vorinity_"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/lightoftheworld/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.lightoftheworld.LightOfTheWorld"
+    ],
+    "client": [
+      "dev.lightoftheworld.client.LightClient"
+    ],
+    "fabric-client-gametest": [
+      "dev.lightoftheworld.client.test.LightGameTest"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "lightoftheworld.mixins.json"
+  ]
+}

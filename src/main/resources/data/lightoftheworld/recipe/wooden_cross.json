@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " S ",
+  "SPS",
+  " S "
+ ],
+ "key": {
+  "S": "minecraft:stick",
+  "P": "#minecraft:planks"
+ },
+ "result": {
+  "id": "lightoftheworld:wooden_cross",
+  "count": 1
+ }
+}

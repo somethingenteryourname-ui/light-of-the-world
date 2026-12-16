@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " D ",
+  "DCD",
+  " D "
+ ],
+ "key": {
+  "D": "minecraft:diamond",
+  "C": "lightoftheworld:golden_cross"
+ },
+ "result": {
+  "id": "lightoftheworld:diamond_cross",
+  "count": 1
+ }
+}

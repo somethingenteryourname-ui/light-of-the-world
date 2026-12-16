@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "lightoftheworld:block/church_altar"
+  },
+  "facing=east": {
+   "model": "lightoftheworld:block/church_altar",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "lightoftheworld:block/church_altar",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "lightoftheworld:block/church_altar",
+   "y": 270
+  }
+ }
+}

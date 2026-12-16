@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:book",
+  "minecraft:gold_ingot",
+  "minecraft:leather",
+  "minecraft:red_dye"
+ ],
+ "result": {
+  "id": "lightoftheworld:holy_bible",
+  "count": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "GSG",
+  "TCT",
+  "GBG"
+ ],
+ "key": {
+  "G": "minecraft:gold_block",
+  "S": "minecraft:nether_star",
+  "T": "minecraft:totem_of_undying",
+  "C": "lightoftheworld:netherite_cross",
+  "B": "lightoftheworld:holy_bible"
+ },
+ "result": {
+  "id": "lightoftheworld:holy_cross",
+  "count": 1
+ }
+}

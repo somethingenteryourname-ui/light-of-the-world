@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "WCW",
+  "QGQ",
+  "QQQ"
+ ],
+ "key": {
+  "W": "minecraft:white_carpet",
+  "C": "minecraft:candle",
+  "Q": "minecraft:quartz_block",
+  "G": "minecraft:gold_block"
+ },
+ "result": {
+  "id": "lightoftheworld:church_altar",
+  "count": 1
+ }
+}

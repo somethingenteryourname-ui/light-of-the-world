@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": "minecraft:netherite_upgrade_smithing_template",
+ "base": "lightoftheworld:diamond_cross",
+ "addition": "#minecraft:netherite_tool_materials",
+ "result": {
+  "id": "lightoftheworld:netherite_cross"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "lightoftheworld:stone_church",
+   "weight": 3
+  },
+  {
+   "structure": "lightoftheworld:timber_church",
+   "weight": 2
+  },
+  {
+   "structure": "lightoftheworld:desert_church",
+   "weight": 2
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 26,
+  "separation": 9,
+  "salt": 1784102231
+ }
+}

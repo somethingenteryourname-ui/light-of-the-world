@@ -181,7 +181,7 @@ public final class Prayers {
         Vec3d base = p.getEntityPos();
         Fx.sound(w, base, SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, 0.9f, 0.6f);
         Fx.sound(w, base, SoundEvents.ITEM_BOOK_PAGE_TURN, 0.8f, 0.8f);
-        DisplayEntity.ItemDisplayEntity halo = Vfx.sprite(w, base.add(0, 1.75, 0), Vfx.Sprite.RING, color,
+        DisplayEntity.ItemDisplayEntity halo = Vfx.sprite(w, base.add(0, 1.42, 0), Vfx.Sprite.RING, color,
                 DisplayEntity.BillboardMode.FIXED, 0.05f, ticks + 4);
         Scheduler.later(p, 6, () -> Vfx.scaleTo(halo, 0.85f, 10));
         Scheduler.later(p, ticks - 8, () -> Vfx.scaleTo(halo, 0.01f, 8));

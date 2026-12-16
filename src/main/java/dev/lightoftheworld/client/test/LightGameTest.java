@@ -122,9 +122,15 @@ public class LightGameTest implements FabricClientGameTest {
             ServerPlayerEntity p = player(server);
             ServerWorld w = (ServerWorld) p.getEntityWorld();
             int y = groundY(w, x, 0);
-            p.teleport(w, x + 0.5, y + 30, -30.5, Set.of(), 0, 30, false);
+            p.teleport(w, x + 0.5, y + 26, -34.5, Set.of(), 0, 28, false);
             p.getAbilities().flying = true;
             p.sendAbilitiesUpdate();
+        });
+        ctx.waitTicks(40);
+        sp.getClientWorld().waitForChunksRender();
+        sp.getServer().runOnServer(server -> {
+            ServerWorld w = (ServerWorld) player(server).getEntityWorld();
+            int y = groundY(w, x, 0);
             server.getCommandManager().parseAndExecute(server.getCommandSource(),
                     "place structure lightoftheworld:" + id + " " + x + " " + y + " 0");
         });
@@ -319,7 +325,7 @@ public class LightGameTest implements FabricClientGameTest {
             sp.getServer().runOnServer(server -> {
                 ServerPlayerEntity p = player(server);
                 System.out.println("WATER_TEST effect=" + p.hasStatusEffect(ModEffects.WATER_WALKING));
-                p.teleport((ServerWorld) p.getEntityWorld(), p.getX(), p.getY() + 0.2, p.getZ() + 6, Set.of(), 180, 20, false);
+                p.teleport((ServerWorld) p.getEntityWorld(), p.getX(), Math.floor(p.getY()) - 0.05, p.getZ() + 6, Set.of(), 180, 20, false);
             });
             view(ctx, Perspective.THIRD_PERSON_FRONT);
             ctx.waitTicks(30);

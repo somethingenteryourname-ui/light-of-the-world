@@ -56,8 +56,8 @@ public final class BodyPoses {
                 new float[]{1.00f, -0.30f, 0.00f, 0f, -0.20f, 0.00f, 0f, 0f, 0.00f, 0.00f, 0f}));
         TRACKS.put(Anim.JUDGMENT, new Keyframes(
                 new float[]{0.00f, -0.30f, 0.00f, 0f, -0.20f, 0.00f, 0f, 0f, 0.00f, 0.00f, 0.00f},
-                new float[]{0.14f, -3.05f, 0.15f, 0f, -3.05f, -0.15f, 0f, 0f, 0.25f, 0.25f, -0.55f},
-                new float[]{0.86f, -3.05f, 0.20f, 0f, -3.05f, -0.20f, 0f, 0f, 0.25f, 0.25f, -0.60f},
+                new float[]{0.14f, -2.95f, 0.00f, -0.35f, -2.95f, 0.00f, 0.35f, 0f, 0.25f, 0.25f, -0.55f},
+                new float[]{0.86f, -2.95f, 0.00f, -0.40f, -2.95f, 0.00f, 0.40f, 0f, 0.25f, 0.25f, -0.60f},
                 new float[]{1.00f, -0.30f, 0.00f, 0f, -0.20f, 0.00f, 0f, 0f, 0.00f, 0.00f, 0.00f}));
         TRACKS.put(Anim.RESURRECTION, new Keyframes(
                 new float[]{0.00f, -0.60f, 1.20f, 0f, -0.60f, -1.20f, 0f, 0f, 0.30f, -0.30f, -0.70f},

@@ -388,8 +388,10 @@ public final class Faith {
                 halo[0] = Vfx.sprite(w, at.add(0, 2.25, 0), Vfx.Sprite.RING, 0xFFE08A, DisplayEntity.BillboardMode.FIXED, 0.1f, total - 35 + 10);
                 Vfx.next(p, () -> Vfx.scaleTo(halo[0], 1.1f, 10));
                 p.addStatusEffect(new StatusEffectInstance(StatusEffects.LEVITATION, 22, 0, false, false, false));
-                title(p, Text.literal("Your prayers are heard").formatted(Formatting.GOLD),
-                        Text.literal("\"Ask, and it shall be given you\" - Matthew 7:7").formatted(Formatting.YELLOW), 10, 60, 20);
+                title(p, Text.literal("\u271D").formatted(Formatting.GOLD),
+                        Text.literal("Your prayers are heard").formatted(Formatting.YELLOW), 10, 60, 20);
+                p.sendMessage(Text.literal("\"Ask, and it shall be given you; seek, and ye shall find.\" - Matthew 7:7")
+                        .formatted(Formatting.YELLOW, Formatting.ITALIC), false);
             }
             // 35+: you float in the light, the rays turn slowly behind you
             if (age > 35) {

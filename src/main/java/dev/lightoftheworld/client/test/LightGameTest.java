@@ -171,7 +171,7 @@ public class LightGameTest implements FabricClientGameTest {
     @Override
     public void runTest(ClientGameTestContext ctx) {
         ctx.runOnClient(mc -> {
-            mc.options.getViewDistance().setValue(8);
+            mc.options.getViewDistance().setValue(6);
             mc.options.getSimulationDistance().setValue(6);
         });
         try (TestSingleplayerContext sp = ctx.worldBuilder().create()) {

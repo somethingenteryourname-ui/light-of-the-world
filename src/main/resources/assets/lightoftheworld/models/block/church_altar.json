@@ -8,8 +8,7 @@
   "cloth_top": "lightoftheworld:block/altar_cloth_top",
   "cloth": "lightoftheworld:block/altar_cloth",
   "gold": "minecraft:block/gold_block",
-  "candle": "minecraft:block/white_candle",
-  "wick": "minecraft:block/glowstone",
+  "candle": "minecraft:block/white_candle_lit",
   "particle": "minecraft:block/quartz_block_side"
  },
  "elements": [
@@ -334,124 +333,214 @@
     7
    ],
    "to": [
-    3,
+    3.5,
     18.5,
-    8
+    8.5
    ],
    "faces": {
     "north": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "south": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "east": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "west": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "up": {
-     "texture": "#candle"
-    },
-    "down": {
+     "uv": [
+      0,
+      6,
+      2,
+      8
+     ],
      "texture": "#candle"
     }
    }
   },
   {
    "from": [
-    13,
+    12.5,
     15.2,
     7
    ],
    "to": [
-    14,
+    14.0,
     18.5,
-    8
+    8.5
    ],
    "faces": {
     "north": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "south": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "east": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "west": {
+     "uv": [
+      0,
+      8,
+      2,
+      14
+     ],
      "texture": "#candle"
     },
     "up": {
-     "texture": "#candle"
-    },
-    "down": {
+     "uv": [
+      0,
+      6,
+      2,
+      8
+     ],
      "texture": "#candle"
     }
    }
   },
   {
    "from": [
-    2.35,
+    2.6,
     18.5,
-    7.35
+    7.6
    ],
    "to": [
-    2.65,
-    19.3,
-    7.65
+    2.9,
+    19.2,
+    7.9
    ],
    "faces": {
     "north": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     },
     "south": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     },
     "east": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     },
     "west": {
-     "texture": "#wick"
-    },
-    "up": {
-     "texture": "#wick"
-    },
-    "down": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     }
    }
   },
   {
    "from": [
-    13.35,
+    13.1,
     18.5,
-    7.35
+    7.6
    ],
    "to": [
-    13.65,
-    19.3,
-    7.65
+    13.4,
+    19.2,
+    7.9
    ],
    "faces": {
     "north": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     },
     "south": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     },
     "east": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     },
     "west": {
-     "texture": "#wick"
-    },
-    "up": {
-     "texture": "#wick"
-    },
-    "down": {
-     "texture": "#wick"
+     "uv": [
+      0,
+      5,
+      1,
+      6
+     ],
+     "texture": "#candle"
     }
    }
   }
